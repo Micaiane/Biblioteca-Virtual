@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <img src="IMPEn.png" alt="Biblioteca Virtual">
+        </div>
+        <div class="logo">
+            <h1>Biblioteca Virtual</h1>
+        </div>
+        
+        <div class="search-bar">
+            <input type="text" id="search" placeholder="Pesquisar livros..."> 
+            <button onclick="searchBooks()">Pesquisar</button>
+        </div>
+    </header>
+
+
+    
+    <nav class="menu" id="menu">
+        <div class="pagina"> 
+           <p><a href="paginaInicial.html">Página Inicial <i class="fas fa-home"></i></a></p>
+   
+       </div>
+       <br>    
+   <div class="livros">
+            <p> <a href="disponivel.html" target="_blank">Livros Disponíveis<i class="fas fa-book"></i></a></p>
+       </div>  
+    <br>   
+     <div class="todoslivros">       
+           <p> <a href="todos.html">Todos os Livros <i class="fas fa-book-open"></i></a></p>
+       </div> 
+    <br>   
+       <div class="pendentes">      
+          <p> <a href="pendentes.html">Livros Pendentes <i class="fas fa-clock"></i></a></p>
+       </div>  
+    </nav>
+
+    <section id="showcase">
+        <div class="container">
+            <h1>Bem-vindo à Biblioteca Virtual</h1>
+            <p>Pesquise, encontre e reserve seus livros favoritos</p>
+            <div id="search-box">
+                <input type="text" id="search" placeholder="Procure um livro...">
+                <input type="submit" id="search-btn" value="Pesquisar">
+            </div>
+        </div>
+    </section>
+    <section id="book-list" class="container">
+        <!-- Livros serão exibidos aqui -->
+    </section>
+
+
+    
+
+    <footer class="Ricardina-footer">
+        <p><strong>&copy; IMPEN 2024 - Todos os direitos reservados.</strong></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

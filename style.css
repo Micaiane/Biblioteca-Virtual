@@ -1,0 +1,550 @@
+* {
+    padding: 0;
+    margin: 0;
+   
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+
+.contas{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: rgb(215, 231, 231);
+}
+
+
+.login{
+    position: relative;
+    width: 300px;
+    height: 500px;
+    background: #fff;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.login01{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+}
+
+h2{
+    font-size: 30px;
+    color: #000;
+    text-align: center;
+}
+
+
+
+.input{
+    position: relative;
+    margin: 30px 0;
+    border-bottom: 2px solid #000;
+}
+
+.input label{
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: #000;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input input{
+    width: 320px;
+    height: 40px;
+    font-size: 16px;
+    color: #000;
+    padding: 0 5px;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.input input:focus~label,
+.input input:valid~label {
+    top: -5px;
+}
+
+.lembre{
+    margin: -5px 0 15px 5px;
+}
+
+.lembre label{
+    color:#000;
+    font-size: 14px;
+}
+
+.lembre label input{
+    accent-color: #0ef;
+}
+
+
+
+#button{
+    text-decoration: none;
+    text-align: center;
+    color: #000;
+    padding: 10px;
+    width: 100%;
+    background-color: #0ef;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.link{
+    font-size: 14px;
+    text-align: center;
+    margin: 15px 0;
+}
+
+.link p{
+    color: #000;
+}
+
+
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(21,113,136);
+
+    color: white;
+    
+}
+
+.logo img {
+    position: relative;
+    height: 20px;
+    width: 20px;
+    margin-right: 20px;
+    border-radius: 50%;
+    left: 50px;
+}
+
+.logo h1 {
+    
+    font-size: 30px;
+    margin: auto;
+    text-align: center;
+  top: 400px;
+  margin-right: 500px;
+}
+
+
+
+
+nav p a {
+    color: #2c6db2;
+    text-decoration: none;
+    font-weight: bold;
+   padding: 10px;
+ 
+    font-size: 11px;
+    font-family: sans-serif;
+   
+}
+.pagina{
+    background-color: #d7e0eb;
+    padding: 20px; 
+    margin: 10px;
+}
+
+.livros{
+    background-color: #d7e0eb;
+    padding: 20px;
+    margin: 10px;
+}
+
+.sobre{
+    background-color: #d7e0eb;
+    padding: 20px;
+    margin: 10px;
+}
+
+.contacto{
+    background-color: #d7e0eb;
+    padding: 20px;
+    margin: 10px;
+   
+}
+
+
+
+.menu{
+    background-color: rgb(175, 203, 214);
+    width: 240px;
+    padding: 20px;
+    height: 60vh;
+}
+
+nav p a:hover {
+    text-decoration: underline;
+}
+
+
+
+
+
+
+main {
+    margin-left: 250px;
+    margin-top: -515px;
+    
+}
+
+
+
+.tudo{
+   
+    width: auto;
+  margin-left: 100px;
+    
+}
+
+#showcase {
+    min-height: 400px;
+    text-align: center;
+    color: rgb(21,113,136);
+    margin-right: 200px;
+}
+#showcase h1 {
+    margin-top: 100px;
+    padding: 50px;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+#showcase p {
+    font-size: 20px;
+}
+#search-box {
+    margin: 20px 0;
+
+}
+#search-box input[type="text"] {
+    width: 80%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+    background:  rgb(175, 203, 214);
+ 
+}
+#search-box input[type="submit"] {
+    padding: 10px 20px;
+    background: #0779e4;
+    border: none;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+    header ul li {
+        display: block;
+        text-align: center;
+        padding: 10px 0;
+    }
+    #showcase {
+        min-height: 300px;
+    }
+    #showcase h1 {
+        font-size: 40px;
+    }
+    #showcase p {
+        font-size: 16px;
+    }
+}
+
+
+
+
+
+
+
+.Ricardina-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color: rgb(175, 203, 214);
+    color: #333;
+    text-align: center;
+    padding: 10px 0;
+
+}
+
+.Ricardina-footer p{
+    margin-left: 100px;
+}
+
+.termos a{
+    margin-left: 100px;
+}
+
+
+.cabe{
+    background-color: rgb(21,113,136);
+    padding: 30px; 
+}
+
+.cabe p a{
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+.cabe p a:hover {
+    text-decoration: underline;
+}
+
+.logotipo img{
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+
+}
+
+.pmenu{
+   margin-left: 600px;
+   display: inline-block;
+}
+
+.pmenu a{
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    padding-left: 100px;
+}
+
+.pmenu a:hover{
+    text-decoration: underline;
+}
+
+
+.hero {
+    position: relative;
+    background: url('f2.jpg') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.icone{
+ font-size: 100px;
+}
+
+.formato{
+    width: 90%;
+    background-color: rgb(206, 214, 214);
+    margin: auto;
+    text-align: center;
+   padding: 200px;
+}
+
+.Nossos{
+    padding: 10px;
+}
+
+
+.texto{
+    text-align: justify;
+    padding: 10px;
+}
+
+.tema{
+    color: rgb(0, 0, 82);
+}
+
+.sub{
+    color: rgb(21,113,136);
+    font-size: 24px;
+}
+
+
+
+
+
+.nos{
+    font-family: Arial, sans-serif;
+    background-color: #003366;
+    color: #fff;
+
+}
+
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.logo img {
+   height: 200px;
+   width: 200px;
+    margin: 20px auto;
+}
+
+
+
+.social-icons a {
+    margin: 0 10px;
+    color: #fff;
+    font-size: 30px;
+    text-decoration: none;
+    margin-left: 50px;
+  
+}
+
+.social-icons a:hover {
+    color: #00cc66;
+}
+
+
+.section {
+    margin: 20px 0;
+    margin-left: 50px;
+}
+
+.section h1 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.section ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.section ul li {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.section ul li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.section ul li a:hover {
+    text-decoration: underline;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 20px;
+}
+
+li {
+    background:rgb(175, 203, 214);
+    border: 1px solid #b3d7ff;
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    transition: background 0.3s;
+}
+
+li:hover {
+    background: #cce5ff; 
+}
+
+a {
+    text-decoration: none;
+    color: #003366; 
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #b3d7ff;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgb(21,113,136);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: rgb(175, 203, 214);
+        }
+
+         /* Estilos para o campo de pesquisa */
+         .search-container {
+            margin-bottom: 20px;
+        }
+
+        input[type="text"] {
+            padding: 10px;
+            width: 100%;
+            margin-bottom: 20px;
+            font-size: 16px;
+            border: 1px solid #b3d7ff;
+            border-radius: 5px;
+        }
+
+        .logout p a{
+    text-decoration: none;
+    background-color: red;
+    color: #000;
+    padding: 10px;
+    border-radius: 5px;
+ 
+
+}
+.logout p a:hover{
+ background-color:crimson;
+}
+.logout{
+ margin-top: -200px;
+}
+
+.logo img {
+   height: 200px;
+   width: 200px;
+    margin: 20px auto;
+}
+
+.virtual{
+    color: #f4f4f4;
+}
+       
